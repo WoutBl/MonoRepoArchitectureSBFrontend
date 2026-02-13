@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "../../../packages/config/theme.css";
+@source "../../../packages/*/src/**/*.{vue,js,ts}";
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
